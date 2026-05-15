@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/produtos.css">
+    <link rel="stylesheet" href="css/foooter.css">
+    <link rel="stylesheet" href="css/responsividade.css">
+    <link rel="shortcut icon" href="patasunidas.jpeg" type="image/x-icon">
+    <title>Patas Unidas</title>
+</head>
+<body id="inicio">
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="tamanho">O Bem-estar do seu pet <h1 class="laranja">em boas patas </h1> </h1>
+            <p>Serviços profissionais, produtos selecionados e recomendações</p>
+            <p>inteligentes.</p>
+            <p>Simples, confiável e feito com amor.</p>
+            <div class="buttons">
+                <a href="#produtos"><button class="btn-primary">Nossos Produtos</button></a>
+                <a href="#servicos"><button class="btn-secondary">Conhecer Serviços</button></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="infos">
+        <h3>Serviços</h3>
+        <h1 id="servicos">Cuidados completos para seu melhor amigo</h1>
+    </div>
+
+    <section  class="section-card">
+
+        <div class="card">
+            <img src="img/banhoetosa.jpg" alt="Banho e Tosa" class="card-img">
+            <div class="card-content">
+                <div class="card-header">
+                    <h2 class="card-title">Banho & Tosa</h2>
+                    <span class="card-price">R$ 89</span>
+                </div>
+                <p class="card-description">Higiene completa com produtos premium e profissionais experientes.</p>
+                <a href="html/agendamento.html"><button class="card-button">Agendar agora</button></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="img/gato.jpg" alt="Banho e Tosa" class="card-img">
+            <div class="card-content">
+                <div class="card-header">
+                    <h2 class="card-title">Veterinária em Casa</h2>
+                    <span class="card-price">R$ 149</span>
+                </div>
+                <p class="card-description">Consulta veterinária no conforto da sua casa. Vacinas, check-ups e tratamentos.</p>
+                <a href="html/agendamento.html"><button class="card-button">Agendar agora</button></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="img/twodogs.jpg" alt="Banho e Tosa" class="card-img">
+            <div class="card-content">
+                <div class="card-header">
+                    <h2 class="card-title">Hotel & Daycare</h2>
+                    <span class="card-price">R$ 79/dia</span>
+                </div>
+                <p class="card-description">Ambiente seguro, divertido e monitorado 24h. Seu pet nunca fica sozinho.</p>
+                <a href="html/agendamento.html"><button class="card-button">Agendar agora</button></a>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="infos">
+        <h3>acessórios & compras</h3>
+        <h1 id="produtos">Tudo o que seu pet ama em um só lugar</h1>
+    </div>
+
+    <section class="janela-principal-topo">
+
+        <div class="janela-principal">
+
+        <aside class="painel-lateral">
+            <h3>Filtrar</h3>
+    
+            <input type="radio" name="filtro" id="todos" checked>
+            <label for="todos" class="botao-seletor" onclick="executarFiltro('total')">Todos</label>
+
+            <input type="radio" name="filtro" id="racoes">
+            <label for="racoes" class="botao-seletor" onclick="executarFiltro('racoes')">Rações</label>
+
+            <input type="radio" name="filtro" id="acessorios">
+            <label for="acessorios" class="botao-seletor" onclick="executarFiltro('acessorio')">Acessórios</label>
+            
+            <input type="radio" name="filtro" id="remedios">
+            <label for="remedios" class="botao-seletor" onclick="executarFiltro('remedios')">Remédios</label>
+
+        </aside>
+
+            <main class="grade-exibicao">
+                <div class="bloco-item racoes">
+                    <img src="products/racaogolden.webp" class="foto-produto">
+                    <strong class="nome-comercial">Ração Premium Cães Adultos</strong>
+                    <div class="etiqueta-preco">R$ 180,00</div>
+                    <span class="texto-categoria">Tipo: Rações</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+                <div class="bloco-item acessorio">
+                    <img src="products/guiaretratil5m.webp" class="foto-produto">
+                    <strong class="nome-comercial">Guia Retrátil 5 metros</strong>
+                    <div class="etiqueta-preco">R$ 85,00</div>
+                    <span class="texto-categoria">Tipo: Acessórios</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+                <div class="bloco-item remedios">
+                    <img src="products/AntipulgaseCarrapatos.webp" class="foto-produto">
+                    <strong class="nome-comercial">Antipulgas e Carrapatos</strong>
+                    <div class="etiqueta-preco">R$ 75,00</div>
+                    <span class="texto-categoria">Tipo: Remédios</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+                <div class="bloco-item remedios">
+                    <img src="products/glecopan.webp" class="foto-produto">
+                    <strong class="nome-comercial">Vitamina Suplemento Pet</strong>
+                    <div class="etiqueta-preco">R$ 35,00</div>
+                    <span class="texto-categoria">Tipo: Remédios</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+                <div class="bloco-item racoes">
+                    <img src="products/racaoparagatos.webp" class="foto-produto">
+                    <strong class="nome-comercial">Ração Gatos Castrados 1kg</strong>
+                    <div class="etiqueta-preco">R$ 45,00</div>
+                    <span class="texto-categoria">Tipo: Rações</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+                <div class="bloco-item acessorio">
+                    <img src="products/camanuvem.webp" class="foto-produto">
+                    <strong class="nome-comercial">Cama Nuvem Lavável G</strong>
+                    <div class="etiqueta-preco">R$ 120,00</div>
+                    <span class="texto-categoria">Tipo: Acessórios</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+                <div class="bloco-item remedios">
+                    <img src="products/shampooparacaes.jpg" class="foto-produto">
+                    <strong class="nome-comercial">Shampoo Antialérgico</strong>
+                    <div class="etiqueta-preco">R$ 42,00</div>
+                    <span class="texto-categoria">Tipo: Remédios</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+                <div class="bloco-item racoes">
+                    <img src="products/petisco.jpg" class="foto-produto">
+                    <strong class="nome-comercial">Petisco Natural de Frango</strong>
+                    <div class="etiqueta-preco">R$ 15,90</div>
+                    <span class="texto-categoria">Tipo: Rações</span>
+                    <a href="html/compraa.html">
+                        <button class="button-filtro">Comprar</button>
+                    </a>
+                </div>
+
+            </main>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            
+            <div class="footer-col">
+                <h3>Patas Unidas</h3>
+                <p>Cuidados profissionais e amor para o seu melhor amigo.</p>
+                <p class="slogan">O bem-estar do seu pet em boas patas 🐾</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#">Sobre Nós</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul class="contact-list">
+                    <li>
+                        <img src="icons/marcador.png" alt="Endereço" class="icon-footer">
+                        Recife, Pernambuco
+                    </li>
+                    <li>
+                        <img src="icons/chamada-telefonica.png" alt="Telefone" class="icon-footer">
+                        (81) 99999-9999
+                    </li>
+                    <li>
+                        <img src="icons/envelope.png" alt="Email" class="icon-footer">
+                        patasunidas@gmail.com
+                    </li>
+                    <li>
+                        <img src="icons/semana-do-calendario.png" alt="Horário" class="icon-footer">
+                        Segunda a Sábado - 08h às 20h
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-link">
+                        <img src="icons/instagram.png" alt="Instagram" class="icon-footer">
+                        Instagram
+                    </a>
+                    <a href="#" class="social-link">
+                        <img src="icons/facebook.png" alt="Facebook" class="icon-footer">
+                        Facebook
+                    </a>
+                    <a href="#" class="social-link">
+                        <img src="icons/whatsapp (1).png" alt="WhatsApp" class="icon-footer">
+                        WhatsApp
+                    </a>
+                </div>
+                
+                <div class="pagamentos">
+                    <p>Formas de Pagamento:</p>
+                    <img src="icons/visa.png" alt="Visa" class="payment-icon">
+                    <img src="icons/MasterCard_Logo.svg.webp" alt="Mastercard" class="payment-icon">
+                    <img src="icons/pix.webp" alt="Pix" class="payment-icon">
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Patas Unidas - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

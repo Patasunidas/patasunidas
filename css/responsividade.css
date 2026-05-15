@@ -1,0 +1,195 @@
+/* ============================================= */
+/*          RESPONSIVIDADE COMPLETA              */
+/* ============================================= */
+
+@media (max-width: 1200px) {
+    .janela-principal {
+        width: 95%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero-content h1 {
+        font-size: 4rem;
+    }
+}
+
+/* ===================== TABLET E CELULAR ===================== */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar ul {
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        padding: 20px 0;
+        display: none;
+        text-align: center;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
+    .nav-container {
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 32px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: #333;
+    }
+
+    /* Hero */
+    .hero {
+        height: 70vh;
+        min-height: 450px;
+        padding: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+        line-height: 1.1;
+    }
+
+    .hero-content p {
+        font-size: 1.15rem;
+    }
+
+    .btn-primary, .btn-secondary {
+        padding: 16px 26px;
+        font-size: 1.1rem;
+        margin: 8px 5px;
+    }
+
+    /* Seções Infos */
+    .infos {
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .infos h1 {
+        font-size: 2.2rem;
+    }
+
+    /* Cards de Serviços */
+    .section-card {
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto 30px;
+    }
+
+    /* Produtos */
+    .janela-principal {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 15px;
+    }
+
+    .painel-lateral {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .botao-seletor {
+        width: auto;
+        padding: 12px 22px;
+        font-size: 1rem;
+    }
+
+    .grade-exibicao {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        width: 100%;
+    }
+}
+
+/* ===================== CELULARES PEQUENOS ===================== */
+@media (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-content p {
+        font-size: 1.05rem;
+    }
+
+    .section-card {
+        padding: 10px;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    .grade-exibicao {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 15px;
+    }
+
+    .bloco-item {
+        padding: 12px;
+    }
+
+    .foto-produto {
+        height: 120px;
+    }
+
+    .nome-comercial {
+        font-size: 16px;
+    }
+
+    .etiqueta-preco {
+        font-size: 18px;
+    }
+}
+
+/* ===================== CELULARES MUITO PEQUENOS ===================== */
+@media (max-width: 360px) {
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .grade-exibicao {
+        grid-template-columns: 1fr;
+    }
+
+    .bloco-item {
+        max-width: 100%;
+    }
+}
+
+/* Ajustes gerais */
+@media (max-width: 768px) {
+    .footer-container {
+        gap: 30px;
+    }
+
+    .footer {
+        padding: 50px 15px 25px;
+    }
+
+    .janela-principal-topo {
+        height: auto;
+        min-height: auto;
+    }
+}

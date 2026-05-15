@@ -1,0 +1,116 @@
+.janela-principal-topo{
+    height: 120vh;
+}
+.janela-principal { 
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    gap: 30px; 
+    padding: 20px;
+    flex-wrap: wrap;
+    font-family: Segoe UI, sans-serif; 
+    margin: auto;
+}
+
+.painel-lateral { 
+    width: 150px;
+}
+.botao-seletor { 
+    display: block; 
+    width: 100%; 
+    padding: 12px; 
+    margin-bottom: 8px; 
+    border: none; 
+    border-radius: 20px; 
+    background: white; 
+    color: black; 
+    cursor: pointer; 
+    text-align: center;
+    transition: 0.2s;
+}
+
+input[type="radio"]:checked + .botao-seletor {
+    background-color: orange;
+    color: white;
+    border-color: orange;
+}
+
+.botao-seletor:hover { 
+    background: #efefef; 
+}
+.botao-seletor.ativo{
+    background-color: orange;
+    color: white;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.grade-exibicao { 
+    flex: 1;
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+    width: 75%;
+}
+
+.bloco-item { 
+    width: 200px; 
+    border: 1px solid #ddd; 
+    border-radius: 10px; 
+    padding: 15px; 
+    background: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.bloco-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    z-index: 1;
+}
+.foto-produto { 
+    width: 100%; 
+    height: 140px;
+    object-fit: cover; 
+    background: #ccc; 
+    border-radius: 5px;  
+}
+
+.nome-comercial { 
+    font-size: 18px; 
+    margin: 10px 0; 
+    display: block;
+}
+.etiqueta-preco { 
+    color: #e67e22; 
+    font-weight: bold; 
+    font-size: 20px; 
+}
+.texto-categoria { 
+    display: block; 
+    font-size: 12px; 
+    color: #95a5a6; 
+    margin-top: 5px; 
+    text-transform: uppercase; 
+}
+
+.fora-de-foco { 
+    display: none;
+}
+
+.button-filtro{
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #FFA500;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.button-filtro:hover{
+    background-color: #d68b00;
+}
+

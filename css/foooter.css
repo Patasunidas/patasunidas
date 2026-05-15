@@ -1,0 +1,106 @@
+ html {
+    scroll-behavior: smooth;
+}
+
+#servicos, #produtos, .infos {
+    scroll-margin-top: 100px;
+}
+
+.footer {
+    background-color: #1a1a1a;
+    color: #ddd;
+    padding: 60px 20px 30px;
+    margin-top: 80px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+.footer-col h3 {
+    color: #ff8c00;
+    margin-bottom: 15px;
+}
+
+.footer-col h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #ff8c00;
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.icon-footer {
+    width: 22px;
+    height: 22px;
+    vertical-align: middle;
+    margin-right: 10px;
+    filter: brightness(0) invert(0.9);
+}
+
+.contact-list li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: #ddd;
+    text-decoration: none;
+}
+
+.social-link:hover {
+    color: #ff8c00;
+}
+
+.payment-icon {
+    width: 30px;
+    height: 25px;
+    margin-right: 8px;
+    border-radius: 4px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 15px 20px;
+    }
+}

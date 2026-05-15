@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/agendamento.css">
+    <title>Agendamento de Horário - Pet Shop</title>
+</head>
+<body>
+
+<div class="container">
+    <input type="checkbox" id="trigger-confirm">
+
+    <div class="scheduler-form">
+        <div class="category-title">Serviços</div>
+        <h2>Agende um Horário</h2>
+        
+        <div class="form-group">
+            <label for="name">Nome do Dono</label>
+            <input type="text" id="name" placeholder="Digite seu nome completo">
+        </div>
+
+        <div class="form-group">
+            <label for="pet-name">Nome do Pet</label>
+            <input type="text" id="pet-name" placeholder="Digite o nome do seu pet">
+        </div>
+
+        <div class="form-group">
+            <label for="service">Serviço desejado</label>
+            <select id="service">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="1">Banho & Tosa</option>
+                <option value="2">Veterinária em Casa</option>
+                <option value="3">Hotel & Daycare</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="date">Data do Agendamento</label>
+            <input type="date" id="date">
+        </div>
+
+        <div class="form-group">
+            <label>Horários Disponíveis</label>
+            <div class="time-grid">
+                <div class="time-slot">
+                    <input type="radio" id="time1" name="time" value="09:00">
+                    <label for="time1">09:00</label>
+                </div>
+                <div class="time-slot">
+                    <input type="radio" id="time2" name="time" value="10:00">
+                    <label for="time2">10:00</label>
+                </div>
+                <div class="time-slot">
+                    <input type="radio" id="time3" name="time" value="11:00">
+                    <label for="time3">11:00</label>
+                </div>
+                <div class="time-slot">
+                    <input type="radio" id="time4" name="time" value="14:00">
+                    <label for="time4">14:00</label>
+                </div>
+                <div class="time-slot">
+                    <input type="radio" id="time5" name="time" value="15:00">
+                    <label for="time5">15:00</label>
+                </div>
+                <div class="time-slot">
+                    <input type="radio" id="time6" name="time" value="16:00">
+                    <label for="time6">16:00</label>
+                </div>
+            </div>
+        </div>
+
+        <label for="trigger-confirm" class="btn-fake-submit">Confirmar Agendamento</label>
+    </div>
+
+    <div class="loading-screen">
+        <div class="spinner"></div>
+        <p style="color: #666666; font-weight: 600; font-size: 15px;">Processando seu agendamento...</p>
+    </div>
+
+    <div class="success-screen">
+        <img src="../html/comprasimg/verificar (4).png">
+        <h2>Horário Reservado!</h2>
+        <p>A solicitação para o seu melhor amigo foi enviada. Entraremos em contato para validar os detalhes do pet.</p>
+        
+        <a href="../index.html" class="btn-back">Voltar aos Serviços</a>
+    </div>
+</div>
+
+</body>
+</html>

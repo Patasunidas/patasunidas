@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/compracss.css">
+  <title>Checkout Seguro</title>
+</head>
+<body>
+
+  <div class="checkout-card">
+
+    <h2>Informações de Entrega e Pagamento</h2>
+    
+    <div class="form-grid">
+      
+      <div class="form-group full-width">
+        <label>Nome Completo</label>
+        <div class="input-wrapper">
+          <img src="comprasimg/do-utilizador.png" alt="Usuário">
+          <input type="text" placeholder="Ex: Maria Oliveira">
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label>Rua / Logradouro</label>
+        <div class="input-wrapper">
+          <img src="comprasimg/loc.png" alt="Endereço">
+          <input type="text" placeholder="Ex: Av. Paulista">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Número</label>
+        <div class="input-wrapper">
+          <img src="comprasimg/vista-da-rua.png" alt="Número">
+          <input type="text" placeholder="Ex: 123">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Cidade / Estado</label>
+        <div class="input-wrapper">
+          <img src="comprasimg/construcao.png" alt="Cidade">
+          <input type="text" placeholder="Ex: São Paulo - SP">
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label>Número do Cartão</label>
+        <div class="input-wrapper">
+          <img src="comprasimg/cartao-de-credito (1).png" alt="Cartão">
+          <input type="text" placeholder="0000 0000 0000 0000">
+        </div>
+      </div>
+
+    </div>
+
+    <input type="checkbox" id="buy-trigger">
+    <label for="buy-trigger" class="btn-submit">Confirmar e Pagar</label>
+
+    <div class="loading-screen">
+      <div class="spinner"></div>
+      <p>Processando seu pagamento seguro...</p>
+    </div>
+
+    <div class="success-screen">
+      <img src="comprasimg/verificar (4).png" class="success-img" alt="Compra Realizada com Sucesso">
+      <h3>Compra Realizada!</h3>
+      <p>Seu pedido foi confirmado com sucesso.</p>
+      
+      <a href="../index.html" class="btn-back">Voltar para a Loja</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
